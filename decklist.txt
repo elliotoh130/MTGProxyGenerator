@@ -1,0 +1,17 @@
+# MTG Proxy Decklist
+# One card name per line. Optionally prefix with a quantity:
+# 4 Lightning Bolt   or   2x Counterspell
+
+# Edit the cards below:
+
+
+1 Lunarch Veteran / Luminous Phantom (MID) 27
+
+ 
+ 
+
+#SIDEBOARD:
+#1 Sarah Jane Smith
+#1 The Third Doctor
+
+#1 Morska, Undersea Sleuth

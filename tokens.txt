@@ -1,0 +1,10 @@
+# Token list - one token per line.
+# Same format rules as decklist.txt:
+#   "1 Treasure", "2x Soldier", or Moxfield style "1 Treasure (OTJ) 21"
+# Lines starting with '#' and blank lines are ignored.
+# Tokens print at half scale (31.5 x 44 mm), 6x6 per page, into tokens.pdf.
+#
+# Examples (uncomment or replace with your own):
+# 4 Treasure
+# 2 Soldier
+# 1 Food
